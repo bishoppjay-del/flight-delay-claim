@@ -5,3 +5,5 @@ main{padding:24px 0}form{background:#fff;border-radius:12px;padding:20px;box-sha
 select,input[type=number]{width:100%;padding:10px;border:1px solid #c8d0dc;border-radius:8px;font-size:1rem}.chk{font-weight:400}button,.btn{display:inline-block;margin-top:16px;background:var(--acc);color:#fff;border:0;border-radius:8px;padding:12px 18px;font-size:1rem;font-weight:700;text-decoration:none;cursor:pointer}
 #result{margin-top:18px;background:#fff;border-radius:12px;padding:4px 20px}.yes{color:var(--ok)}.no{color:var(--no)}.warn{color:var(--warn)}
 section{margin-top:28px}footer{font-size:.9rem;color:#555;padding:24px 0 40px}footer a{color:var(--acc)}
+
+.help{font-size:.9rem;color:#555;margin:10px 0 0}
