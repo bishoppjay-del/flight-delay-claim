@@ -20,6 +20,6 @@ document.getElementById('calc').addEventListener('submit',function(e){e.preventD
  var note='';
  if(band===2&&ev==='delay'&&h<4){amt=amt/2;note=' (halved: long-haul delay of 3 to 4 hours)';}
  if(ex){out.innerHTML=html+'<p class="warn"><b>Extraordinary circumstances claimed.</b> Bad weather, air traffic control restrictions, security risks and some strikes can remove compensation. Technical faults usually do not. Ask the airline for the specific reason in writing.</p><p>If the reason turns out to be ordinary, the figure would be <b>'+cur+amt+'</b> per passenger under '+scheme+note+'.</p>';return;}
- out.innerHTML=html+'<p class="yes"><b>Likely claim: '+cur+amt+' per passenger</b> under '+scheme+note+'.</p><p>That is fixed compensation on top of meals, care and a refund or re-route. Claim directly with the airline first; claim companies often keep 25 to 35%.</p><p><a class="btn" href="https://payhip.com/Andwatco?utm_source=flight-delay-claim&utm_medium=result">Get the claim letter kit</a></p>';
+ out.innerHTML=html+'<p class="yes"><b>Likely claim: '+cur+amt+' per passenger</b> under '+scheme+note+'.</p><p>That is fixed compensation on top of meals, care and a refund or re-route. Claim directly with the airline first; claim companies often keep 25 to 35%.</p><p><a class="btn" href="https://payhip.com/b/q1hYn?utm_source=flight-delay-claim&utm_medium=result">Get the claim letter kit</a></p>';
 });
 })();
