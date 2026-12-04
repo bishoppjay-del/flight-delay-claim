@@ -7,3 +7,4 @@ select,input[type=number]{width:100%;padding:10px;border:1px solid #c8d0dc;borde
 section{margin-top:28px}footer{font-size:.9rem;color:#555;padding:24px 0 40px}footer a{color:var(--acc)}
 
 .help{font-size:.9rem;color:#555;margin:10px 0 0}
+#faq h3{font-size:1.05rem;margin:18px 0 6px}#faq p{margin:0 0 8px}
